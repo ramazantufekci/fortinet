@@ -58,6 +58,7 @@ yapılandıracaksınız.
 5.  **SAML Single Sign-On** alanında **Manual** seçeneğini belirleyin.
 6.  **Management IP/FQDN** alanında **Specify** seçeneğini belirleyin ve
     `10.10.10.3` değerini girin.
+	![](/lab13/security-fabric/images/2_Security_Fabric_6_c.png)
 7.  Yapılandırmayı kaydetmek için **OK** düğmesine tıklayın.
 8.  Ayarları onaylamak için tekrar **OK** düğmesine tıklayın.
 
@@ -74,6 +75,7 @@ Local-FortiGate üzerinden izin vereceksiniz.
 3.  Remote-FortiGate cihazının seri numarasına sağ tıklayın.
 4.  **Authorization** seçeneğini ve ardından **Authorize** komutunu
     seçin.
+	![](/lab13/security-fabric/images/2_Security_Fabric_15_a.png)
 5.  Yetkilendirme işleminin tamamlanması için birkaç dakika bekleyin.
     Gerekirse sayfayı yenileyin veya Local-FortiGate GUI oturumunu
     kapatıp yeniden açın.
@@ -82,7 +84,7 @@ Local-FortiGate üzerinden izin vereceksiniz.
 > topolojide görünür. Böylece hem ISFW hem de Remote-FortiGate, kök
 > cihaz Local-FortiGate'in alt cihazları olarak listelenir. Görünümün
 > güncellenmesi için sayfayı yenilemeniz gerekebilir.
-
+![](/lab13/security-fabric/images/2_Security_Fabric_18.png)
 ## 4. Security Fabric Dağıtım Sonucunu Kontrol Etme
 
 Bu bölümde Security Fabric dağıtımının sonucunu kök cihaz
@@ -95,11 +97,13 @@ Local-FortiGate üzerinden kontrol edeceksiniz.
 
 2.  **Security Fabric** bileşenini kontrol edin. Bu bileşen, Security
     Fabric içindeki tüm FortiGate cihazlarını gösterir.
+	![](/lab13/security-fabric/images/2_Security_Fabric_26_a.png)
 
 3.  **Security Fabric \> Physical Topology** menüsüne tıklayın.
 
     Bu sayfa, Security Fabric içindeki erişim katmanı cihazlarının
     görsel gösterimini sunar.
+	![](/lab13/security-fabric/images/2_Security_Fabric_27_a.png)
 
 4.  Topoloji görünümünü yenilemek için gerekirse **Update Now**
     düğmesine tıklayın.
@@ -111,7 +115,7 @@ Local-FortiGate üzerinden kontrol edeceksiniz.
 
     Bu pano, Security Fabric içindeki her cihazın hangi arayüzler
     üzerinden bağlantı kurduğuna ilişkin bilgileri gösterir.
-
+![](/lab13/security-fabric/images/2_Security_Fabric_28_a.png)
 6.  Topoloji görünümünü güncellemek için gerekirse **Update Now**
     düğmesine tıklayın.
 
