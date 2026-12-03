@@ -32,7 +32,7 @@ Remote-FortiGate ile Local-FortiGate arasındaki bağlantı IPsec VPN tüneli ü
 
 ### Laboratuvar Topolojisi
 
-![FortiGate Security Fabric Topolojisi](/images/2_Security-Fabric-Topology-7.4.png)
+![FortiGate Security Fabric Topolojisi](/lab13/security-fabric/images/2_Security-Fabric-Topology-7.4.png)
 
 ## Laboratuvar Senaryosu
 
