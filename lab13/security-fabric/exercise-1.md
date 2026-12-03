@@ -20,13 +20,17 @@ olduklarında bu ayarlar otomatik olarak diğer cihazlara aktarılır.
 2.  **Security Fabric \> Fabric Connectors** menüsüne tıklayın.
 3.  **Logging & Analytics** seçeneğini belirleyin ve **Edit** düğmesine
     tıklayın.
-4.  **FortiAnalyzer Logging** seçeneğini etkinleştirin.
+    ![](/lab13/security-fabric/images/1_FAZ_config1.png)
+4.  **FortiAnalyzer Logging** seçeneğini etkinleştirin 
+ ![](/lab13/security-fabric/images/1_FAZ_config3.png)
 5.  Ayarları, laboratuvar kılavuzundaki örnek ekran görüntüsünde
     gösterildiği şekilde düzenleyin.
+    ![](/lab13/security-fabric/images/1_FAZ_config2.png)
 6.  **OK** düğmesine tıklayın.
 7.  Açılan doğrulama penceresinde **Accept** düğmesine tıklayın.
+     ![](/lab13/security-fabric/images/1_FAZ_config4.png)
 8.  **Security Fabric \> Fabric Connectors \> Logging & Analytics**
-    bölümündeki durumun **Connected** olduğunu doğrulayın.
+    bölümündeki durumun **Connected** olduğunu doğrulayın.![](/lab13/security-fabric/images/1_FAZ_config5.png)
 
 ## 2. Local-FortiGate (Root) Üzerinde Security Fabric Yapılandırması
 
@@ -40,7 +44,7 @@ Bu bölümde Security Fabric'in kök cihazını yapılandıracaksınız.
 3.  **port3** arayüzünü seçin ve **Edit** düğmesine tıklayın.
 4.  **Administrative Access** bölümünde **Security Fabric Connection**
     kutusunu işaretleyin.
-5.  **Network** bölümünde **Device detection** seçeneğini etkinleştirin.
+5.  **Network** bölümünde **Device detection** seçeneğini etkinleştirin.![](/lab13/security-fabric/images/2_Security_Fabric_1_a.png)
 6.  **OK** düğmesine tıklayın.
 7.  **Network \> Interfaces** menüsüne dönün ve **port1** arayüzünü
     genişletin.
@@ -81,7 +85,7 @@ Fabric bağlantılarına izin vermesi gerekir.
 
   Fabric name                         `fortinet`
   -----------------------------------------------------------------------
-
+![](/lab13/security-fabric/images/2_Security_Fabric_4.png)
 5.  **OK** düğmesine tıklayın.
 
 ## 3. ISFW Üzerinde Security Fabric Yapılandırması
@@ -112,7 +116,7 @@ izleyin.
 3.  **port1** arayüzünü seçin ve **Edit** düğmesine tıklayın.
 4.  **Administrative Access** bölümünde **Security Fabric Connection**
     kutusunun işaretli olduğunu doğrulayın.
-5.  **Network** bölümünde **Device detection** seçeneğini etkinleştirin.
+5.  **Network** bölümünde **Device detection** seçeneğini etkinleştirin.![](/lab13/security-fabric/images/2_Security_Fabric_5.png)
 6.  **OK** düğmesine tıklayın.
 
 ### ISFW cihazını mevcut Security Fabric'e katma (downstream)
@@ -122,13 +126,13 @@ izleyin.
 2.  **Security Fabric Setup** seçeneğini ve ardından **Edit** düğmesini
     seçin.
 3.  **Security Fabric Settings** bölümündeki **Security Fabric role**
-    alanında **Join Existing Fabric** seçeneğini belirleyin.
+    alanında **Join Existing Fabric** seçeneğini belirleyin. ![](/lab13/security-fabric/images/ISFW-Telemtry.png)
 4.  **Upstream FortiGate IP** alanına `10.0.1.254` IP adresini girin.
 5.  **SAML Single Sign-On** alanında **Manual** seçeneğini belirleyin.
 6.  **Management IP/FQDN** alanında **Specify** seçeneğini belirleyin ve
     `10.0.1.200` değerini girin.
 7.  **Management port** alanında **Specify** seçeneğini belirleyin ve
-    `443` değerini girin.
+    `443` değerini girin.![](/lab13/security-fabric/images/2_Security_Fabric_6a.png)
 8.  **OK** düğmesine tıklayın.
 9.  Ayarları onaylamak için tekrar **OK** düğmesine tıklayın.
 
@@ -148,7 +152,7 @@ Bu bölümde ISFW cihazının Security Fabric'e katılmasına Local-FortiGate
     menüsüne tıklayın.
 2.  ISFW FortiGate cihazının seri numarasına sağ tıklayın.
 3.  **Authorization** seçeneğini ve ardından **Authorize** komutunu
-    seçin.
+    seçin.![](/lab13/security-fabric/images/2_Security_Fabric_8_a.png)
 4.  Yetkilendirme işleminin tamamlanması için birkaç dakika bekleyin.
     Gerekirse sayfayı yenileyin veya Local-FortiGate GUI oturumunu
     kapatıp yeniden açın.
@@ -157,7 +161,7 @@ Bu bölümde ISFW cihazının Security Fabric'e katılmasına Local-FortiGate
     Security Fabric'e başarıyla katıldığını gösterir.
 6.  **ISFW** simgesinin üzerine gelerek güvenlik duvarı ayarlarının
     özetini görüntüleyin ve cihazın Security Fabric'e doğru şekilde
-    kaydedildiğini doğrulayın.
+    kaydedildiğini doğrulayın.![](/lab13/security-fabric/images/1_ISFW_registered.png)
 
 ## 5. Security Fabric Dağıtım Sonucunu Kontrol Etme
 
@@ -177,7 +181,7 @@ kontrol edeceksiniz.
     tıklayın.
 
 4.  **Security Fabric** bileşenini kontrol edin. Bu bileşen, Security
-    Fabric'e katılmış FortiGate cihazlarını gösterir.
+    Fabric'e katılmış FortiGate cihazlarını gösterir.![](/lab13/security-fabric/images/2_Security_Fabric_10_a.png)
 
 5.  Local-FortiGate GUI arayüzünde **Security Fabric \> Physical
     Topology** menüsüne tıklayın.
@@ -188,13 +192,13 @@ kontrol edeceksiniz.
     Bu sayfa, Security Fabric içindeki erişim katmanı cihazlarının
     görsel gösterimini sunar. Topoloji görünümünüz örnek ekran
     görüntüsüyle birebir aynı olmayabilir.
-
+![](/lab13/security-fabric/images/2_security_1_device.png)
 7.  Local-FortiGate GUI arayüzünde **Security Fabric \> Logical
     Topology** menüsüne tıklayın.
 
     Bu pano, Security Fabric içindeki cihazları birbirine bağlayan
     arayüzler hakkında bilgi gösterir.
-
+![](/lab13/security-fabric/images/2_security_1_device_logicalview.png)
 ## 6. Laboratuvar Kontrol Listesi
 
   -----------------------------------------------------------------------
